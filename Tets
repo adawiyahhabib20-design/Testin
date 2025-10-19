@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Hijab Brand</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; text-align: center; }
+    header { background: #e8baba; padding: 20px; }
+    h1 { margin: 0; }
+    .product { display: inline-block; margin: 20px; border: 1px solid #ccc; padding: 10px; }
+    img { width: 200px; height: auto; }
+    button { background: #a44; color: white; padding: 10px; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Hijab Store</h1>
+    <p>Beautiful hijabs for every occasion</p>
+  </header>
+
+  <div class="product">
+    <img src="hijab1.jpg" alt="Hijab 1">
+    <h2>Classic Black Hijab</h2>
+    <p>RM 39.90</p>
+    <button onclick="window.location.href='https://wa.me/60123456789'">Order via WhatsApp</button>
+  </div>
+
+  <div class="product">
+    <img src="hijab2.jpg" alt="Hijab 2">
+    <h2>Elegant Nude Hijab</h2>
+    <p>RM 45.90</p>
+    <button onclick="window.location.href='https://wa.me/60123456789'">Order via WhatsApp</button>
+  </div>
+
+</body>
+</html>
